@@ -1,0 +1,28 @@
+﻿{
+    "schema":  1,
+    "mod":  [
+                {
+                    "version":  "0.1.0-dev.352",
+                    "build":  1,
+                    "channel":  "dev",
+                    "date":  "2026-12-20",
+                    "url":  "https://github.com/NeonDev2/FC5VR-Releases/releases/download/mod-0.1.0-dev.352/FC5VR-mod-0.1.0-dev.352.zip",
+                    "sha256":  "BC9A99E2B95010D733E911C56486120BDAC023B18EAB5FE10C058AC37FE7CFDF",
+                    "size":  12652196,
+                    "notes":  "First test build",
+                    "minLauncher":  ""
+                }
+            ],
+    "launcher":  [
+                     {
+                         "version":  "0.2.0-dev.1",
+                         "build":  1,
+                         "channel":  "dev",
+                         "date":  "2026-12-20",
+                         "url":  "https://github.com/NeonDev2/FC5VR-Launcher/releases/download/v0.2.0-dev.1/FC5VRLauncher.exe",
+                         "sha256":  "99263F8C53CBC2331CBAB16921DE340D5F97115636BB7B3C4F6634F47B071E13",
+                         "size":  75813609,
+                         "notes":  "First test build"
+                     }
+                 ]
+}
