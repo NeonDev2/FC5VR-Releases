@@ -11,6 +11,17 @@
                     "size":  12652196,
                     "notes":  "First test build",
                     "minLauncher":  ""
+                },
+                {
+                    "version":  "0.1.0-dev.353",
+                    "build":  2,
+                    "channel":  "dev",
+                    "date":  "2026-12-20",
+                    "url":  "https://github.com/NeonDev2/FC5VR-Releases/releases/download/mod-0.1.0-dev.353/FC5VR-mod-0.1.0-dev.353.zip",
+                    "sha256":  "4DF25073AB91C9B84C32AC26A5AE69F42F6EABAA89EE4E7D98BA25D672154A73",
+                    "size":  12652562,
+                    "notes":  "Hands face the right way with no calibration; after-load blackout back on",
+                    "minLauncher":  ""
                 }
             ],
     "launcher":  [
