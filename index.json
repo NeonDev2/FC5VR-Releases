@@ -1,7 +1,17 @@
 ﻿{
     "schema":  1,
     "mod":  [
-
+                {
+                    "version":  "0.1.0-dev.354",
+                    "build":  3,
+                    "channel":  "dev",
+                    "date":  "2026-12-20",
+                    "url":  "https://github.com/NeonDev2/FC5VR-Releases/releases/download/mod-0.1.0-dev.354/FC5VR-mod-0.1.0-dev.354.zip",
+                    "sha256":  "DC6E211CEA97897763D1274C7AD454080D2DD8806B0AAEFCE503FE7645441E1D",
+                    "size":  12646368,
+                    "notes":  "Returning guns fall through the ground and your body instead of hanging in the air; no 30 s wait at game start",
+                    "minLauncher":  ""
+                }
             ],
     "launcher":  [
                      {
