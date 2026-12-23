@@ -11,6 +11,17 @@
                     "size":  12646368,
                     "notes":  "Returning guns fall through the ground and your body instead of hanging in the air; no 30 s wait at game start",
                     "minLauncher":  ""
+                },
+                {
+                    "version":  "0.1.0-dev.435",
+                    "build":  4,
+                    "channel":  "dev",
+                    "date":  "2026-12-23",
+                    "url":  "https://github.com/NeonDev2/FC5VR-Releases/releases/download/mod-0.1.0-dev.435/FC5VR-mod-0.1.0-dev.435.zip",
+                    "sha256":  "FA649864FBE548C39F5B8393A969E78E915A34E6175D06AA402AD0A02A3C0F83",
+                    "size":  12929177,
+                    "notes":  "Test build. Update the launcher first (VERSIONS, top), then install this version and press BUILD on the SETUP page. The rounds and magazines for your hands also need \"FC5Content - VR Mags\" applied in FC Mod Installer.\n\nNew since 0.1.0-dev.354\n- Reloading: Button, Arcade, Floating and Manual. Manual covers magazines, shells, revolvers, break-action guns, bolt actions, LMG belts and rocket launchers.\n- Bows and slingshots: draw, aim and let go by hand.\n- Two-handed grips, fixed grip points and hand poses for each gun.\n- Scopes show a real picture inside the glass, for either eye.\n- HUD parts sit on their own layers. Health goes on the inside or outside of the forearm; health and ammo can be resized.\n- Mounted guns, levers and valves follow your hands.\n- Better body and arm movement; the last good hand pose is kept when tracking is lost.\n- Works with more SteamVR controllers.\n- Smoother VR menu, and many fixes.\n\nKnown: this build has passed offline checks but the newest parts (launcher reloading, floating belts and arrows) have not been played in a headset yet.",
+                    "minLauncher":  ""
                 }
             ],
     "launcher":  [
@@ -23,6 +34,16 @@
                          "sha256":  "99263F8C53CBC2331CBAB16921DE340D5F97115636BB7B3C4F6634F47B071E13",
                          "size":  75813609,
                          "notes":  "First test build"
+                     },
+                     {
+                         "version":  "0.2.0-dev.2",
+                         "build":  2,
+                         "channel":  "dev",
+                         "date":  "2026-12-23",
+                         "url":  "https://github.com/NeonDev2/FC5VR-Launcher/releases/download/v0.2.0-dev.2/FC5VRLauncher.exe",
+                         "sha256":  "4CFB3EAD3A16F450905B4E87817EEBCD5E40FDB2F63C3BA21737311BB02E07B1",
+                         "size":  75889108,
+                         "notes":  "Reloading a gun needs the new magazine and round builder in this launcher. Updates now also bring new hand positions for the guns."
                      }
                  ]
 }
